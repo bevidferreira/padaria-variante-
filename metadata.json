@@ -1,0 +1,6 @@
+{
+  "name": "Padaria Variante",
+  "description": "Gastronomia tradicional portuguesa em Romariz, Portugal. Menus diários, Especial Bacalhau, jantares de grupo e reservas diretas pelo WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
